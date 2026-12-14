@@ -1,0 +1,2 @@
+Main-Class: client.ClientMain
+Class-Path: lib/gson-2.11.0.jar

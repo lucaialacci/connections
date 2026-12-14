@@ -1,0 +1,125 @@
+[
+  {
+    "gameId": 0,
+    "groups": [
+      {
+        "theme": "PIANETI",
+        "words": [
+          "MARTE",
+          "VENERE",
+          "GIOVE",
+          "SATURNO"
+        ]
+      },
+      {
+        "theme": "STRUMENTI A CORDA",
+        "words": [
+          "VIOLINO",
+          "CHITARRA",
+          "ARPA",
+          "VIOLA"
+        ]
+      },
+      {
+        "theme": "FORMAGGI ITALIANI",
+        "words": [
+          "ASIAGO",
+          "FONTINA",
+          "PECORINO",
+          "TALEGGIO"
+        ]
+      },
+      {
+        "theme": "COLORI",
+        "words": [
+          "ROSSO",
+          "VERDE",
+          "GIALLO",
+          "BLU"
+        ]
+      }
+    ]
+  },
+  {
+    "gameId": 1,
+    "groups": [
+      {
+        "theme": "CAPITALI EUROPEE",
+        "words": [
+          "PARIGI",
+          "BERLINO",
+          "MADRID",
+          "LISBONA"
+        ]
+      },
+      {
+        "theme": "PARTI DELLA BICICLETTA",
+        "words": [
+          "SELLA",
+          "PEDALE",
+          "CATENA",
+          "MANUBRIO"
+        ]
+      },
+      {
+        "theme": "VULCANI ITALIANI",
+        "words": [
+          "ETNA",
+          "VESUVIO",
+          "STROMBOLI",
+          "VULCANO"
+        ]
+      },
+      {
+        "theme": "FORMATI DI PASTA",
+        "words": [
+          "PENNE",
+          "FUSILLI",
+          "RIGATONI",
+          "FARFALLE"
+        ]
+      }
+    ]
+  },
+  {
+    "gameId": 2,
+    "groups": [
+      {
+        "theme": "SEMI DELLE CARTE FRANCESI",
+        "words": [
+          "CUORI",
+          "QUADRI",
+          "FIORI",
+          "PICCHE"
+        ]
+      },
+      {
+        "theme": "ALBERI",
+        "words": [
+          "QUERCIA",
+          "BETULLA",
+          "ABETE",
+          "PINO"
+        ]
+      },
+      {
+        "theme": "LINGUAGGI DI PROGRAMMAZIONE",
+        "words": [
+          "JAVA",
+          "PYTHON",
+          "KOTLIN",
+          "SWIFT"
+        ]
+      },
+      {
+        "theme": "MESI DI 30 GIORNI",
+        "words": [
+          "APRILE",
+          "GIUGNO",
+          "SETTEMBRE",
+          "NOVEMBRE"
+        ]
+      }
+    ]
+  }
+]
